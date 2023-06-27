@@ -2,6 +2,7 @@
 
 ![ROV Accessories](https://github.com/INVOCEAN/ROV-www.invoceangroup.com/assets/137873414/840d0c2f-29a1-4d34-b139-a32a8e9efbdc)
 
+<meta name="google-site-verification" content="TuuNfZ6buqHZQzmoZidN2lcG98AcmlpIj1n443qyqxg" />
 
 ![Invocean ROV](https://github.com/INVOCEAN/ROV-www.invoceangroup.com/assets/137873414/fd6e49eb-dd57-46d3-8365-8eda3c3838bc)
 
