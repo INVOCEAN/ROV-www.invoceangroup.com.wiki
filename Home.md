@@ -9,5 +9,6 @@ http://www.invoceangroup.com
 
 ![ROV Underwater Inspection](https://github.com/INVOCEAN/ROV-www.invoceangroup.com/assets/137873414/7be49f49-d413-4ad2-8637-190e5f796317)
 
+<meta name="google-site-verification" content="TuuNfZ6buqHZQzmoZidN2lcG98AcmlpIj1n443qyqxg" />
 
 
